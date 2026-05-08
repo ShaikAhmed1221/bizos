@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <title>BizOS - Business Management System</title>
+    <!-- Google Fonts - Modern Font Stack -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+    />
+    <!-- Preconnect for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <style>
+      /* Global Font Settings */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          "Plus Jakarta Sans",
+          "Inter",
+          "Outfit",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 1.5;
+        color: #1e293b;
+        background: #f8fafc;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+
+      /* Typography Improvements */
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Outfit", "Inter", sans-serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        letter-spacing: -0.03em;
+      }
+
+      h2 {
+        font-size: 1.8rem;
+        letter-spacing: -0.02em;
+      }
+
+      /* Better Button Text */
+      button,
+      .button {
+        font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+      }
+
+      /* Input Fields */
+      input,
+      textarea,
+      select {
+        font-family: "Inter", "Plus Jakarta Sans", sans-serif;
+        font-weight: 400;
+      }
+
+      /* Dashboard Stats */
+      .stat-value {
+        font-family: "Outfit", monospace;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      /* Table Text */
+      table {
+        font-family: "Inter", sans-serif;
+      }
+
+      /* Sidebar Navigation */
+      nav {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 500;
+      }
+
+      /* Code and Numbers */
+      .code,
+      .number,
+      .amount {
+        font-family: "Inter", "JetBrains Mono", monospace;
+        font-weight: 500;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #f1f5f9;
+        border-radius: 10px;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 10px;
+        transition: background 0.2s;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Better focus states */
+      :focus {
+        outline: none;
+      }
+
+      /* Selection color */
+      ::selection {
+        background: rgba(99, 102, 241, 0.2);
+        color: #6366f1;
+      }
+
+      /* Loading improvements */
+      #root {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
